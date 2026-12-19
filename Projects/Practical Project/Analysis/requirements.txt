@@ -1,0 +1,10 @@
+# Mall Shopper Profiling - Project Dependencies
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+joblib
+streamlit
