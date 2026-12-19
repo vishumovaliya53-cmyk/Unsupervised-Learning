@@ -237,7 +237,7 @@ The project demonstrates how customer segmentation can support:
 - Duration: 5–10 Minutes
 - Includes: Face + Screen Recording
 
-**Video Link:** [Add Your Google Drive or YouTube Link Here]
+**Video Link:** [https://drive.google.com/file/d/1Z7Lkt79-pOpChgk6jcb09pncAlroaDZ8/view?usp=sharing]
 
 ---
 
